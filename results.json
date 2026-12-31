@@ -1,0 +1,356 @@
+{
+ "cnn": {
+  "report": {
+   "Early blight": {
+    "precision": 0.9794520547945206,
+    "recall": 0.9662162162162162,
+    "f1-score": 0.9727891156462585,
+    "support": 148.0
+   },
+   "Late blight": {
+    "precision": 0.9645390070921985,
+    "recall": 0.918918918918919,
+    "f1-score": 0.9411764705882353,
+    "support": 148.0
+   },
+   "Sehat": {
+    "precision": 0.6896551724137931,
+    "recall": 1.0,
+    "f1-score": 0.8163265306122449,
+    "support": 20.0
+   },
+   "accuracy": 0.9462025316455697,
+   "macro avg": {
+    "precision": 0.8778820781001707,
+    "recall": 0.9617117117117117,
+    "f1-score": 0.9100973722822463,
+    "support": 316.0
+   },
+   "weighted avg": {
+    "precision": 0.9541258879984503,
+    "recall": 0.9462025316455697,
+    "f1-score": 0.9480804980219935,
+    "support": 316.0
+   }
+  },
+  "cm": [
+   [
+    143,
+    5,
+    0
+   ],
+   [
+    3,
+    136,
+    9
+   ],
+   [
+    0,
+    0,
+    20
+   ]
+  ],
+  "errors": [
+   [
+    "Potato___Early_blight/432f1b02-9493-4cf1-8ef7-a40f817e43ff___RS_Early.B 8497.JPG",
+    "Early blight",
+    "Late blight",
+    0.9388542175292969
+   ],
+   [
+    "Potato___Early_blight/72c4221d-f82b-48fc-a91e-8aa46f5cb0cc___RS_Early.B 8399.JPG",
+    "Early blight",
+    "Late blight",
+    0.7401902079582214
+   ],
+   [
+    "Potato___Early_blight/65f6e2f1-300b-42f0-bcc8-467753411947___RS_Early.B 7591.JPG",
+    "Early blight",
+    "Late blight",
+    0.5982571244239807
+   ],
+   [
+    "Potato___Early_blight/1797b5ac-ed8b-4b35-bd01-f8a14d34d6e1___RS_Early.B 8812.JPG",
+    "Early blight",
+    "Late blight",
+    0.6316151022911072
+   ],
+   [
+    "Potato___Early_blight/41cc6e70-9745-413d-b13d-c4775bcdfa7c___RS_Early.B 7610.JPG",
+    "Early blight",
+    "Late blight",
+    0.5122262239456177
+   ],
+   [
+    "Potato___Late_blight/5759c134-1965-4dd2-b71a-4eef4048f962___RS_LB 3975.JPG",
+    "Late blight",
+    "Sehat",
+    0.9164890646934509
+   ],
+   [
+    "Potato___Late_blight/57980690-2488-4715-ae89-84e84d17ee10___RS_LB 3978.JPG",
+    "Late blight",
+    "Sehat",
+    0.9179798364639282
+   ],
+   [
+    "Potato___Late_blight/8829e413-5a7a-4680-b873-e71dfa9dbfe4___RS_LB 3974.JPG",
+    "Late blight",
+    "Sehat",
+    0.9622530937194824
+   ],
+   [
+    "Potato___Late_blight/af17b876-b0e7-43ce-95e8-8591066dfdc9___RS_LB 3976.JPG",
+    "Late blight",
+    "Sehat",
+    0.7448639869689941
+   ],
+   [
+    "Potato___Late_blight/eb5ff6de-b988-42d7-87bf-374a4b938af9___RS_LB 4234.JPG",
+    "Late blight",
+    "Sehat",
+    0.984575629234314
+   ],
+   [
+    "Potato___Late_blight/f14f54ba-3706-4f6e-8152-01226e55c86e___RS_LB 4237.JPG",
+    "Late blight",
+    "Sehat",
+    0.9722985625267029
+   ],
+   [
+    "Potato___Late_blight/c58de13c-b59d-4497-ae5a-08b425919b64___RS_LB 3116.JPG",
+    "Late blight",
+    "Early blight",
+    0.6467205286026001
+   ],
+   [
+    "Potato___Late_blight/1736a728-bae9-4133-bfca-60a7c3b6382c___RS_LB 4855.JPG",
+    "Late blight",
+    "Sehat",
+    0.5084543824195862
+   ],
+   [
+    "Potato___Late_blight/0736dad0-be93-484b-9e89-bcb825fefda1___RS_LB 5454.JPG",
+    "Late blight",
+    "Early blight",
+    0.5337156653404236
+   ],
+   [
+    "Potato___Late_blight/e0a559bf-6345-4c5a-8b42-5545b52a2f1b___RS_LB 5456.JPG",
+    "Late blight",
+    "Early blight",
+    0.5494427680969238
+   ],
+   [
+    "Potato___Late_blight/22d5cf8c-308f-417d-9b05-b00a0791ecef___RS_LB 4797.JPG",
+    "Late blight",
+    "Sehat",
+    0.9116291403770447
+   ],
+   [
+    "Potato___Late_blight/5fa21fbf-774d-48ec-916d-c1d7b8c11c82___RS_LB 4795.JPG",
+    "Late blight",
+    "Sehat",
+    0.9134604930877686
+   ]
+  ]
+ },
+ "mnv2": {
+  "report": {
+   "Early blight": {
+    "precision": 0.9864864864864865,
+    "recall": 0.9864864864864865,
+    "f1-score": 0.9864864864864865,
+    "support": 148.0
+   },
+   "Late blight": {
+    "precision": 0.984375,
+    "recall": 0.8513513513513513,
+    "f1-score": 0.9130434782608695,
+    "support": 148.0
+   },
+   "Sehat": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1-score": 0.6666666666666666,
+    "support": 20.0
+   },
+   "accuracy": 0.9240506329113924,
+   "macro avg": {
+    "precision": 0.8236204954954954,
+    "recall": 0.9459459459459459,
+    "f1-score": 0.8553988771380076,
+    "support": 316.0
+   },
+   "weighted avg": {
+    "precision": 0.9547072784810127,
+    "recall": 0.9240506329113924,
+    "f1-score": 0.9318473674555127,
+    "support": 316.0
+   }
+  },
+  "cm": [
+   [
+    146,
+    2,
+    0
+   ],
+   [
+    2,
+    126,
+    20
+   ],
+   [
+    0,
+    0,
+    20
+   ]
+  ],
+  "errors": [
+   [
+    "Potato___Early_blight/31d0ecc8-045d-4a4a-ac33-431556c83e4c___RS_Early.B 8692.JPG",
+    "Early blight",
+    "Late blight",
+    0.5337826013565063
+   ],
+   [
+    "Potato___Early_blight/1367d3e9-74fe-4d61-ab24-dd389dcb5d54___RS_Early.B 8011.JPG",
+    "Early blight",
+    "Late blight",
+    0.5575337409973145
+   ],
+   [
+    "Potato___Late_blight/5759c134-1965-4dd2-b71a-4eef4048f962___RS_LB 3975.JPG",
+    "Late blight",
+    "Sehat",
+    0.8165201544761658
+   ],
+   [
+    "Potato___Late_blight/57980690-2488-4715-ae89-84e84d17ee10___RS_LB 3978.JPG",
+    "Late blight",
+    "Sehat",
+    0.8962996006011963
+   ],
+   [
+    "Potato___Late_blight/8829e413-5a7a-4680-b873-e71dfa9dbfe4___RS_LB 3974.JPG",
+    "Late blight",
+    "Sehat",
+    0.9680896401405334
+   ],
+   [
+    "Potato___Late_blight/af17b876-b0e7-43ce-95e8-8591066dfdc9___RS_LB 3976.JPG",
+    "Late blight",
+    "Sehat",
+    0.9774612784385681
+   ],
+   [
+    "Potato___Late_blight/0c83302d-4233-4e98-8ecf-755a970495bb___RS_LB 4904.JPG",
+    "Late blight",
+    "Sehat",
+    0.5278388857841492
+   ],
+   [
+    "Potato___Late_blight/6d31cafb-4cf9-455b-ac89-487444b650f7___RS_LB 4236.JPG",
+    "Late blight",
+    "Sehat",
+    0.994563639163971
+   ],
+   [
+    "Potato___Late_blight/f14f54ba-3706-4f6e-8152-01226e55c86e___RS_LB 4237.JPG",
+    "Late blight",
+    "Sehat",
+    0.5746437907218933
+   ],
+   [
+    "Potato___Late_blight/1cd053f6-0016-4680-a924-af15aecd7fb2___RS_LB 4414.JPG",
+    "Late blight",
+    "Sehat",
+    0.5694781541824341
+   ],
+   [
+    "Potato___Late_blight/755c96cf-1bfa-4d35-9ad2-c04dba9f64c8___RS_LB 3262.JPG",
+    "Late blight",
+    "Early blight",
+    0.5080177783966064
+   ],
+   [
+    "Potato___Late_blight/a6f75dd1-c290-4116-be6a-e3c94e40aa2a___RS_LB 3265.JPG",
+    "Late blight",
+    "Sehat",
+    0.5238816142082214
+   ],
+   [
+    "Potato___Late_blight/00695906-210d-4a9d-822e-986a17384115___RS_LB 4026.JPG",
+    "Late blight",
+    "Sehat",
+    0.8728463053703308
+   ],
+   [
+    "Potato___Late_blight/6fc1834e-7909-4177-9480-6cd9f23109b4___RS_LB 4023.JPG",
+    "Late blight",
+    "Sehat",
+    0.8741932511329651
+   ],
+   [
+    "Potato___Late_blight/c1389cbc-d327-478b-92b3-550c3210ed5a___RS_LB 4025.JPG",
+    "Late blight",
+    "Sehat",
+    0.8434172868728638
+   ],
+   [
+    "Potato___Late_blight/0fe7786d-0e2f-4705-839d-898f1d9214b0___RS_LB 2836.JPG",
+    "Late blight",
+    "Sehat",
+    0.7337208986282349
+   ],
+   [
+    "Potato___Late_blight/2425fba0-8d06-4f05-9d0c-258c39777a37___RS_LB 4915.JPG",
+    "Late blight",
+    "Sehat",
+    0.4925520122051239
+   ],
+   [
+    "Potato___Late_blight/32e6ace8-7ca9-4f95-a313-6747d321e8da___RS_LB 4698.JPG",
+    "Late blight",
+    "Early blight",
+    0.7409061193466187
+   ],
+   [
+    "Potato___Late_blight/08ce9666-2dda-4fa8-8d58-55bb9fa19484___RS_LB 3318.JPG",
+    "Late blight",
+    "Sehat",
+    0.8462379574775696
+   ],
+   [
+    "Potato___Late_blight/1dc41475-aa79-43f1-8648-0c8733d246ca___RS_LB 3319.JPG",
+    "Late blight",
+    "Sehat",
+    0.754696786403656
+   ],
+   [
+    "Potato___Late_blight/df6898c4-f3a1-4ff2-8f44-3bc45a8d4ec5___RS_LB 3316.JPG",
+    "Late blight",
+    "Sehat",
+    0.8245009779930115
+   ],
+   [
+    "Potato___Late_blight/f083d357-23f8-45e6-9fac-87e5d0ab9cac___RS_LB 3317.JPG",
+    "Late blight",
+    "Sehat",
+    0.5088309645652771
+   ],
+   [
+    "Potato___Late_blight/62d41420-8e32-47d2-9a37-698c07f7dc16___RS_LB 2543.JPG",
+    "Late blight",
+    "Sehat",
+    0.9231173396110535
+   ],
+   [
+    "Potato___Late_blight/b9474ec5-5a67-4207-98ec-5671c19f8f59___RS_LB 2545.JPG",
+    "Late blight",
+    "Sehat",
+    0.8836345672607422
+   ]
+  ]
+ }
+}
